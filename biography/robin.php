@@ -14,6 +14,8 @@
             </h1>
         </header>
 
+        <p>Welcome! This page will be all about introducing my cute cats. </p>
+
         <p>The first one is Robin, who I rescued when I saw him injured on the road. I fundraised around 44,000 pesos for this recovery and surgeries and now he is fat and happy living with me. </p>
         <img src="pictures/robin.jpeg" width="300" height="400" alt="A picture of a fat orange cat with one eye.">
 
